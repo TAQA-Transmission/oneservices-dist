@@ -4,5 +4,10 @@
   "installUrl": "https://taqa-transmission.github.io/oneservices-dist/contractor/install.html",
   "android": {
     "url": "https://taqa-transmission.github.io/oneservices-dist/contractor/android/OneServicesContractor.apk"
+  },
+  "ios": {
+    "url": "https://taqa-transmission.github.io/oneservices-dist/contractor/ios/OneServicesContractor.ipa",
+    "manifest": "https://taqa-transmission.github.io/oneservices-dist/contractor/ios/manifest.plist",
+    "bundleId": "com.taqatransmission.oneservices.contractor"
   }
 }
