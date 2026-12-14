@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "buildDate": "2026-12-14T09:36:39Z",
+  "version": "1.0.8",
+  "buildDate": "2026-12-14T10:10:47Z",
   "installUrl": "https://taqa-transmission.github.io/oneservices-dist/contractor/install.html",
   "android": {
     "url": "https://taqa-transmission.github.io/oneservices-dist/contractor/android/OneServicesContractor.apk"
