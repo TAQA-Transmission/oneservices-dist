@@ -4,5 +4,10 @@
   "installUrl": "https://taqa-transmission.github.io/oneservices-dist/experimental/install.html",
   "android": {
     "url": "https://taqa-transmission.github.io/oneservices-dist/experimental/android/OneServices.apk"
+  },
+  "ios": {
+    "url": "https://taqa-transmission.github.io/oneservices-dist/experimental/ios/OneServices.ipa",
+    "manifest": "https://taqa-transmission.github.io/oneservices-dist/experimental/ios/manifest.plist",
+    "bundleId": "oneservices.taqatransmission.app"
   }
 }
