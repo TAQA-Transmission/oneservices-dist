@@ -1,6 +1,6 @@
 {
-  "version": "2.13.0.202612140958.experimental",
-  "buildDate": "2026-12-14T10:01:18Z",
+  "version": "2.13.0.202612141053.experimental",
+  "buildDate": "2026-12-14T10:55:58Z",
   "installUrl": "https://taqa-transmission.github.io/oneservices-dist/experimental/install.html",
   "android": {
     "url": "https://taqa-transmission.github.io/oneservices-dist/experimental/android/OneServices.apk"
